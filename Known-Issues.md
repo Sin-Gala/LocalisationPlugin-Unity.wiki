@@ -1,0 +1,2 @@
+# RTL Languages
+While we are trying to incorporate an easy system to switch between RTL and LTR languages, this part is still in development. Currently, it is only availble for the TextLocalizer, and will not work with the TextDropdownLocalizer.
