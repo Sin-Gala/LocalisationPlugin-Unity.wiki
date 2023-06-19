@@ -1,6 +1,7 @@
 The scripts are under the namespace "SinGala.Plugins.Localization", as well as "SinGala.Plugins.Localization.SaveSystem" for the example save system.
 
-# Language.cs : enum of the different supported languages
+# Language.cs
+Enum of the different supported languages
 
 
 # LocalizationManager.cs
@@ -18,23 +19,33 @@ The scripts are under the namespace "SinGala.Plugins.Localization", as well as "
 * public abstract void UpdateValue() : Update the value of the needed component (Image, Sprite, TextMeshProUGUI, etc.) with the correct localized data
 * public void SetNewTranslationsDatas(Translations<T> translations) : Update the possible translations datas values of this specific localizer
 
-### TextLocalizer.cs : Used with strings and TextMeshProUGUI
-### ImageLocalizer.cs : Used with Sprites and Image
-### SpriteLocalizer.cs : Used with Sprites and SpriteRenderer
-### TextDropdownLocalizer : Used with strings and TMP_Dropdown
-### SpriteDropdownLocalizer : Used with Sprites and TMP_Dropdown
+### TextLocalizer.cs
+Used with strings and TextMeshProUGUI
+### ImageLocalizer.cs
+Used with Sprites and Image
+### SpriteLocalizer.cs
+Used with Sprites and SpriteRenderer
+### TextDropdownLocalizer
+Used with strings and TMP_Dropdown
+### SpriteDropdownLocalizer
+Used with Sprites and TMP_Dropdown
 
 
-# Translations.cs : Scriptable Object
+# Translations.cs
+Scriptable Object
 * [field: SerializeField] public virtual TranslationDatas<T>[] Datas { get; protected set; } : The translations datas of a specific content (text, image)
 
-### TextTranslations : Used for strings
-### SpriteTranslations : Used for Sprites
+### TextTranslations
+Used for strings
+### SpriteTranslations
+Used for Sprites
 
-# Special Translations for Dropdowns
+## Special Translations for Dropdowns
 * [field: SerializeField] public virtual List<Translations<T>> Datas { get; protected set; }
-### TextDropdownTranslations : Used for Dropdowns that uses strings
-### SpriteDropdownTranslations : Used for Dropdowns that uses Sprites
+### TextDropdownTranslations
+Used for Dropdowns that uses strings
+### SpriteDropdownTranslations
+Used for Dropdowns that uses Sprites
 
 
 # TranslationDatas.cs
