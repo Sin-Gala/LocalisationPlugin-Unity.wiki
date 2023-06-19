@@ -6,6 +6,8 @@ From there, you'll find a demo scene with the current possible localization comp
 # Setting up the possible languages
 To set up the languages you want to be able to use, you can open the "Languages.cs" script, found in the "Scripts/LocalizationManagement" folders. In this enum, you can add, remove and modify the different languages you wish to support. 
 
+Then, you can go in the "LocalizationManager.cs" script and update the switch statement in the "SetBaseLanguage" function.
+
 /!\ While there is a basic support in the plugin for adding both RTL and LTR languages, it is still under development. If you can, please try to stay with either only RTL or only LTR for now.
 
 # Adding the localizers
