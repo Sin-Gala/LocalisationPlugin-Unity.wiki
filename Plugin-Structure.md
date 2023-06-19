@@ -31,9 +31,10 @@ The scripts are under the namespace "SinGala.Plugins.Localization", as well as "
 ### TextTranslations : Used for strings
 ### SpriteTranslations : Used for Sprites
 
+# Special Translations for Dropdowns
+* [field: SerializeField] public virtual List<Translations<T>> Datas { get; protected set; }
 ### TextDropdownTranslations : Used for Dropdowns that uses strings
 ### SpriteDropdownTranslations : Used for Dropdowns that uses Sprites
-* [field: SerializeField] public virtual List<Translations<T>> Datas { get; protected set; }
 
 
 # TranslationDatas.cs
